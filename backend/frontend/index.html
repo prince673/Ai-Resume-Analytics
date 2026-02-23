@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analytics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Resume Analytics System</h1>
+            <p>Upload your resume to get instant AI-powered feedback.</p>
+        </header>
+
+        <main>
+            <div id="upload-area" class="upload-box">
+                <input type="file" id="resume-input" accept=".pdf,.docx,.jpg,.png" hidden>
+                <div class="icon">📄</div>
+                <p>Drag & Drop your resume here or <span class="highlight">Browse</span></p>
+                <p class="small">Supported: PDF, DOCX, IMG (Max 10MB)</p>
+            </div>
+            
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Analyzing resume with AI models...</p>
+                <p class="small">This may take a few seconds.</p>
+            </div>
+            
+            <div id="error-message" class="error hidden"></div>
+        </main>
+    </div>
+    <script src="upload.js"></script>
+</body>
+</html>

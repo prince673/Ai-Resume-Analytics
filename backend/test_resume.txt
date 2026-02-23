@@ -1,0 +1,5 @@
+Candidate: John Doe
+Email: john@example.com
+Phone: 123-456-7890
+Skills: Python, FastAPI, Docker, Kubernetes, AWS
+Experience: Software Engineer at Tech Corp.

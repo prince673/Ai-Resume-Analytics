@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Dashboard - AI Resume Analytics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <header class="dash-header">
+            <h2>Analysis Results</h2>
+            <div class="actions">
+                <button onclick="window.location.href='index.html'" class="btn secondary">Upload New</button>
+                <button id="export-btn" class="btn primary">Export Report</button>
+            </div>
+        </header>
+
+        <div class="grid-layout">
+            <!-- Profile Section -->
+            <section class="card profile-card">
+                <h3>Candidate Profile</h3>
+                <div id="profile-info">
+                    <p><strong>Name:</strong> <span id="p-name">-</span></p>
+                    <p><strong>Email:</strong> <span id="p-email">-</span></p>
+                    <p><strong>Phone:</strong> <span id="p-phone">-</span></p>
+                    <p><strong>Location:</strong> <span id="p-location">-</span></p>
+                </div>
+            </section>
+
+            <!-- Scores Section -->
+            <section class="card scores-card">
+                <h3>ATS Score</h3>
+                <div class="score-circle">
+                    <span id="ats-score" class="score-val">0</span>
+                    <span class="score-label">/ 100</span>
+                </div>
+                <div class="sub-scores">
+                    <p>Skills: <span id="skill-score">0</span></p>
+                    <p>Layout: <span id="layout-score">0</span></p>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="card skills-card">
+                <h3>Detected Skills</h3>
+                <div id="skills-list" class="tags-container">
+                    <!-- Skills injected here -->
+                </div>
+            </section>
+
+            <!-- Suggestions Section -->
+            <section class="card suggestions-card">
+                <h3>AI Suggestions</h3>
+                <ul id="suggestions-list">
+                    <!-- Suggestions injected here -->
+                </ul>
+            </section>
+
+            <!-- Layout Analysis Section -->
+            <section class="card layout-card">
+                <h3>Layout Analysis</h3>
+                <ul id="layout-list">
+                    <!-- Layout issues injected here -->
+                </ul>
+            </section>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
